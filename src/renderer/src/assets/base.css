@@ -1,0 +1,90 @@
+:root {
+  /* BaseWeb 风格颜色系统 - 简洁黑白 */
+  --ev-c-white: #ffffff;
+  --ev-c-white-soft: #fafafa;
+  --ev-c-white-mute: #f5f5f5;
+
+  --ev-c-black: #000000;
+  --ev-c-black-soft: #111111;
+  --ev-c-black-mute: #1a1a1a;
+
+  /* 灰色系统 - BaseWeb 风格 */
+  --ev-c-gray-50: #fafafa;
+  --ev-c-gray-100: #f5f5f5;
+  --ev-c-gray-200: #e5e5e5;
+  --ev-c-gray-300: #d4d4d4;
+  --ev-c-gray-400: #a3a3a3;
+  --ev-c-gray-500: #737373;
+  --ev-c-gray-600: #525252;
+  --ev-c-gray-700: #404040;
+  --ev-c-gray-800: #262626;
+  --ev-c-gray-900: #171717;
+
+  /* 文本颜色 */
+  --ev-c-text-1: #000000;
+  --ev-c-text-2: rgba(0, 0, 0, 0.7);
+  --ev-c-text-3: rgba(0, 0, 0, 0.5);
+  --ev-c-text-inverse: #ffffff;
+
+  /* 边框颜色 */
+  --ev-c-border: #e5e5e5;
+  --ev-c-border-hover: #d4d4d4;
+
+  /* 按钮样式 */
+  --ev-button-primary-bg: #000000;
+  --ev-button-primary-text: #ffffff;
+  --ev-button-primary-hover-bg: #262626;
+  
+  --ev-button-secondary-bg: transparent;
+  --ev-button-secondary-text: #000000;
+  --ev-button-secondary-border: #000000;
+  --ev-button-secondary-hover-bg: #fafafa;
+}
+
+:root {
+  --color-background: var(--ev-c-white);
+  --color-background-soft: var(--ev-c-white-soft);
+  --color-background-mute: var(--ev-c-white-mute);
+
+  --color-text: var(--ev-c-text-1);
+  --color-text-secondary: var(--ev-c-text-2);
+  --color-text-tertiary: var(--ev-c-text-3);
+
+  --color-border: var(--ev-c-border);
+  --color-border-hover: var(--ev-c-border-hover);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+ul {
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: var(--color-background);
+  line-height: 1.6;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
